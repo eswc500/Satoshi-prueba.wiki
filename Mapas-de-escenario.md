@@ -1,0 +1,13 @@
+Escenario| Rol | Descripcion 
+---|---|---
+E1 | Administrador | Filtrar data de un grafico de dashboard
+* Dirigirse a la pestaña...
+* task2..
+* task3...
+
+Escenario| Rol | Descripcion 
+---|---|---
+E2 | Administrador | Filtrar data de un grafico de dashboard
+* Dirigirse a la pestaña...
+* task2..
+* task3...
